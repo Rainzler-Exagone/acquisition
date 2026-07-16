@@ -1,0 +1,57 @@
+{"level":"info","message":"Hello from acquisition logger","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:13:26:29 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.128.1 Chrome/148.0.7778.271 Electron/42.5.0 Safari/537.36\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:13:40:24 +0000] \"GET /api/ HTTP/1.1\" 200 40 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:13:40:56 +0000] \"GET /health HTTP/1.1\" 500 1216 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:13:41:19 +0000] \"GET /health HTTP/1.1\" 500 1216 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:13:42:50 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"Hello from acquisition logger","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [15/Jul/2026:14:41:58 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.128.1 Chrome/148.0.7778.271 Electron/42.5.0 Safari/537.36\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:14:20 +0000] \"GET /api/auth/signup HTTP/1.1\" 404 154 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:14:25 +0000] \"POST /api/auth/signup HTTP/1.1\" 404 155 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:14:40 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 94 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:34:11 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 94 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User registered successfully: alpha@gmail.com","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:35:16 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 98 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User registered successfully: alpha@gmail.com","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:36:14 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 98 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User registered successfully: alpha@gmail.com","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:00:42:00 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 98 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"Hello from acquisition logger","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:23:40 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.128.1 Chrome/148.0.7778.271 Electron/42.5.0 Safari/537.36\"","service":"acquisition-api"}
+{"level":"error","message":"Error hashing the password Error: rounds must be a number","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: Error hashing","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:19:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:23:54 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error hashing the password Error: rounds must be a number","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: Error hashing","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:21:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:25:25 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error hashing the password Error: rounds must be a number","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: Error hashing","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:20:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:26:59 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error hashing the password Error: minor must be either \"a\" or \"b\"","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: Error hashing","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:20:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:27:27 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User alpha@gmail.com created successfully","service":"acquisition-api"}
+{"level":"info","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisition-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:22:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:28:44 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 406 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: User already exists","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:20:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:31:10 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User alpdha@gmail.com created successfully","service":"acquisition-api"}
+{"level":"info","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisition-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:22:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:31:22 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 406 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: User already exists","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:40:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:23:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:44:47 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User alphad@gmail.com created successfully","service":"acquisition-api"}
+{"level":"info","message":"Signup error Cannot read properties of undefined (reading 'id')","service":"acquisition-api","stack":"TypeError: Cannot read properties of undefined (reading 'id')\n    at signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:27:16)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:45:02 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 406 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"error","message":"Error creating user : Error: User already exists","service":"acquisition-api"}
+{"cause":{},"level":"info","message":"Signup error Error creating user","service":"acquisition-api","stack":"Error: Error creating user\n    at creatUser (file:///C:/Users/TRETEC/Desktop/acquisition/src/services/auth.service.js:41:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async signup (file:///C:/Users/TRETEC/Desktop/acquisition/src/controllers/auth.controller.js:23:18)"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:46:44 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 480 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
+{"level":"info","message":"User phd@gmail.com created successfully","service":"acquisition-api"}
+{"level":"info","message":"User registered successfully: phd@gmail.com","service":"acquisition-api"}
+{"level":"info","message":"::1 - - [16/Jul/2026:21:46:49 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 96 \"-\" \"PostmanRuntime/7.54.0\"","service":"acquisition-api"}
